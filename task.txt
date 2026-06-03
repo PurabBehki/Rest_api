@@ -1,0 +1,10 @@
+REST API    -JSON
+GET/users -list all users
+
+GET/users/1- get the user with id1
+GET/users/2- get the user with id2
+:id=>dynamic 
+POST/users- Create new user
+
+PATCH/users/1- edit the user with id1
+DELETE/users/2- Delete the user with id2
